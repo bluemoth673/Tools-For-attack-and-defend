@@ -1,0 +1,7 @@
+FROM python:3.11-slim
+
+WORKDIR /project
+
+COPY . .
+
+CMD ["python", "defender/main.py", "--threshold", "5", "--window", "60"]

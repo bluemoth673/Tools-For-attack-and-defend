@@ -1,0 +1,17 @@
+services:
+  attacker:
+    build:
+      context: .
+      dockerfile: Dockerfile.attacker
+    volumes:
+      - logs:/project/logs
+
+  defender:
+    build:
+      context: .
+      dockerfile: Dockerfile.defender
+    volumes:
+      - logs:/project/logs
+
+volumes:
+  logs:

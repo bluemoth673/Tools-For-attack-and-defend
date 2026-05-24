@@ -1,0 +1,7 @@
+FROM python:3.11-slim
+
+WORKDIR /project
+
+COPY . .
+
+CMD ["python", "attacker/main.py", "--target", "192.168.1.1", "--mode", "normal", "--threads", "3"]
